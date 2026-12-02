@@ -5,9 +5,8 @@
 
 | | |
 |---|---|
-| **Equipo** | _Nombre 1 (clave única)_ · _Nombre 2_ · _Nombre 3_ |
-| **Profesor** | _Nombre del profesor_ |
-| **Organización GitHub** | `_nombre-de-la-organizacion_` |
+| **Equipo** | Daniela Rojas Salas|
+| **Profesor** | Marco Augusto Vazquez Beltran |
 | **Gestor de base de datos** | PostgreSQL |
 
 ---
