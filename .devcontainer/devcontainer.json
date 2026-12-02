@@ -1,0 +1,22 @@
+{
+  // Entorno de GitHub Codespaces: Python 3.12 + PostgreSQL 16, listo para correr el proyecto.
+  "name": "Hechos de tránsito CDMX · Bases de Datos ITAM",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "app",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}",
+
+  // Al crear el codespace: instala psql y las dependencias de Python
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+
+  // Puerto de la API (uvicorn) para abrir Swagger en el navegador
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "API FastAPI", "onAutoForward": "notify" }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-python.python"]
+    }
+  }
+}

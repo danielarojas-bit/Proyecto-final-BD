@@ -1,0 +1,9 @@
+franja,dia,hechos,pct_hechos,letalidad_pct
+Madrugada (00-05),Entre semana,7871,6.1,4.05
+Madrugada (00-05),Fin de semana,8360,6.5,4.67
+Mañana (06-11),Entre semana,27915,21.6,0.89
+Mañana (06-11),Fin de semana,8869,6.9,1.64
+Tarde (12-17),Entre semana,29646,23.0,0.89
+Tarde (12-17),Fin de semana,11255,8.7,1.12
+Noche (18-23),Entre semana,24654,19.1,1.50
+Noche (18-23),Fin de semana,10500,8.1,2.00
